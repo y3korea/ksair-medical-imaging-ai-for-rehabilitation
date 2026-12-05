@@ -27,7 +27,7 @@ Each chapter has one Google Colab notebook that reproduces the chapter's tables 
 
 1. Click **Open in Colab** for the chapter you want. You need a Google account.
 2. In Colab, choose **File → Save a copy in Drive** so that your changes are kept.
-3. Choose **Runtime → Run all**. On first use each notebook downloads the images it needs into a `data/` folder (MedMNIST files from Zenodo, and a 46 MB bundle of the FracAtlas and ultrasound subsets from this repository). If Colab warns that the notebook was not authored by Google, review it and choose **Run anyway**.
+3. Choose **Runtime → Run all**. On first use each notebook downloads the images it needs into a `data/` folder (MedMNIST files from Zenodo, and a 46 MB bundle of the FracAtlas and ultrasound subsets plus a 4 MB gallery of six radiographs from this repository). If Colab warns that the notebook was not authored by Google, review it and choose **Run anyway**.
 4. Tables (CSV) and figures (PNG, 300 dpi) are written to `outputs/` in the Colab file panel. Download them before the session ends; Colab resets idle sessions.
 5. A fixed seed (`SEED = 2026`) gives the same numbers as the book.
 
@@ -53,7 +53,7 @@ Every image used comes from a dataset released under the **Creative Commons Attr
 | Transverse muscle ultrasound (Polito–Radboud) | Muscle ultrasound | CC BY 4.0 (code MIT) | Marzola F, et al. Comput Biol Med. 2021;135:104623. doi:10.1016/j.compbiomed.2021.104623; data doi:10.17632/3jykz7wz8d.1 |
 | NEMA CT sample (`CT_small.dcm`) | CT | Distributed with pydicom | pydicom test data |
 
-**`data/b3_bundle.tar.part00`–`part12`** contain derivatives made for this book: FracAtlas images padded to square and resized to 128 × 128 (all fractured images plus 1,000 randomly chosen non-fractured ones), four full-resolution FracAtlas radiographs with the COCO fracture annotations, one transverse ultrasound image per subject with its manual mask resized to 252 × 240, and the subject-level grey-level table distributed with the ultrasound dataset. They are shared under CC BY 4.0 with attribution to the original authors listed above. The notebooks verify the bundle's SHA-256 checksum and fall back to the original sources if it is unavailable.
+**`data/b3_bundle.tar.part00`–`part12`** and **`data/b3_gallery.tar.part00`–`part01`** contain derivatives made for this book: FracAtlas images padded to square and resized to 128 × 128 (all fractured images plus 1,000 randomly chosen non-fractured ones), ten full-resolution FracAtlas radiographs (four in the bundle, six in the gallery) with the COCO fracture annotations, one transverse ultrasound image per subject with its manual mask resized to 252 × 240, and the subject-level grey-level table distributed with the ultrasound dataset. They are shared under CC BY 4.0 with attribution to the original authors listed above. The notebooks verify the bundle's SHA-256 checksum and fall back to the original sources if it is unavailable.
 
 Images are used for teaching only. They are not diagnostic examples, and nothing in this repository is a medical device.
 
