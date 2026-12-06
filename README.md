@@ -1,6 +1,6 @@
-# Medical Imaging AI Analysis for Rehabilitation — Companion Notebooks
+# Medical Imaging AI Analysis for Rehabilitation: Companion Notebooks
 
-Practice notebooks for the textbook **_Medical Imaging AI Analysis for Rehabilitation_** (1st edition, 2026; Wansuk Choi, Taeseok Choi, Seoyoon Heo, Yusung Jang et al.), published by the **Korean Society for Artificial Intelligence in Rehabilitation (KSAIR)** — [ksair.org](https://ksair.org).
+Practice notebooks for the textbook **_Medical Imaging AI Analysis for Rehabilitation_** (1st edition, 2026; Wansuk Choi, Taeseok Choi, Seoyoon Heo, Yusung Jang et al.), published by the **Korean Society for Artificial Intelligence in Rehabilitation (KSAIR)** ([ksair.org](https://ksair.org)).
 
 Each chapter has one Google Colab notebook that reproduces the chapter's tables and figures from **real, openly licensed X-ray, CT and ultrasound images**. No installation is needed: click **Open in Colab** next to a chapter.
 
